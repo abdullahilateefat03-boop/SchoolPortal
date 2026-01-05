@@ -1,0 +1,39 @@
+.courses-container {
+  padding: 24px;
+}
+
+.courses-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.courses-table-wrapper {
+  overflow-x: auto;
+}
+
+.courses-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.courses-table th,
+.courses-table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: left;
+}
+
+.courses-table th {
+  background: #f8fafc;
+  font-weight: 600;
+}
+
+.no-courses,
+.courses-loading,
+.courses-error {
+  padding: 16px;
+  font-size: 15px;
+}

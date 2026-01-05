@@ -1,0 +1,93 @@
+.dashboard-container {
+  padding: 30px;
+  background: #f8fafc;
+  min-height: 100vh;
+}
+
+.dashboard-title {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.dashboard-loading,
+.dashboard-error {
+  padding: 30px;
+  font-size: 16px;
+}
+
+.dashboard-message {
+  margin-bottom: 15px;
+  color: #2563eb;
+}
+
+/* CARD */
+.dashboard-card {
+  display: flex;
+  gap: 40px;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+/* LEFT INFO */
+.dashboard-info {
+  flex: 2;
+}
+
+.dashboard-info p {
+  margin-bottom: 10px;
+  font-size: 15px;
+}
+
+/* APPROVAL ICON */
+.approval-status {
+  margin-bottom: 15px;
+}
+
+.approval-status span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.approved {
+  color: #16a34a;
+}
+
+.pending {
+  color: #f59e0b;
+}
+
+/* RIGHT PROFILE */
+.dashboard-profile {
+  flex: 1;
+  text-align: center;
+}
+
+.passport-img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 4px; /* square, not circle */
+  border: 1px solid #e5e7eb;
+}
+
+/* BUTTON */
+.generate-btn {
+  margin-top: 15px;
+  padding: 10px 14px;
+  border: none;
+  background: #2563eb;
+  color: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.generate-btn:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}

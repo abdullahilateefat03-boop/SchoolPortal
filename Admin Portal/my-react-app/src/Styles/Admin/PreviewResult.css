@@ -1,0 +1,74 @@
+
+
+/* Container for the preview card */
+.preview-card {
+  width: 900px;
+  margin: 30px auto;
+  padding: 25px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+/* Heading */
+.preview-card h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Result details */
+.preview-card p {
+  margin-bottom: 20px;
+  line-height: 1.5;
+  color: #555;
+}
+
+/* Table styling */
+.preview-card table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 25px;
+}
+
+.preview-card th,
+.preview-card td {
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+.preview-card th {
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+.preview-card tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+/* Publish button */
+.publish-btn {
+  display: block;
+  margin: 0 auto;
+  padding: 10px 20px;
+  background-color: #4caf50;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.publish-btn:hover {
+  background-color: #45a049;
+}
+
+/* Loading text */
+.preview-card p.loading {
+  text-align: center;
+  font-style: italic;
+  color: #888;
+}

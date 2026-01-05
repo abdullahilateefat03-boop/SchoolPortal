@@ -1,0 +1,60 @@
+.top-header {
+  height: 56px;
+  background: #1f2a44;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+}
+
+.header-title {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  color: whitesmoke;
+  font-size: 36px;
+  font-weight: 600;
+  pointer-events: none; /* prevents blocking clicks */
+}
+
+/* Hamburger */
+.hamburger-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: whitesmoke;
+  display: flex;
+  align-items: center;
+}
+
+/* Right side */
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.icon-btn {
+  background: none;
+  color: white;
+  border: none;
+  cursor: pointer;
+  padding: 6px;
+  border-radius: 6px;
+}
+
+
+.logout-btn {
+  background: #ef4444;
+  border: none;
+  color: white;
+
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+

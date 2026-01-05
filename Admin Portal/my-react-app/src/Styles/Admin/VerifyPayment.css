@@ -1,0 +1,106 @@
+.admin-page {
+  padding: 20px;
+  background-color: #f4f7fb;
+  min-height: 100vh;
+  font-family: 'Inter', sans-serif;
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: #203d64;
+}
+
+.payments-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.payments-table th,
+.payments-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.payments-table th {
+  background-color: #203d64;
+  color: #fff;
+}
+
+.status {
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  color: #fff;
+}
+
+.status.success { background-color: #28a745; }
+.status.pending { background-color: #ffc107; color: #212529; }
+.status.failed { background-color: #dc3545; }
+
+.btn-download {
+  padding: 6px 12px;
+  background-color: #203d64;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-download:hover { background-color: #162a45; }
+
+.error {
+  color: #dc3545;
+  font-weight: 600;
+}
+
+/* ================= MOBILE FRIENDLY ================= */
+@media screen and (max-width: 768px) {
+  .payments-table,
+  .payments-table thead,
+  .payments-table tbody,
+  .payments-table th,
+  .payments-table td,
+  .payments-table tr {
+    display: block; /* stack everything */
+  }
+
+  .payments-table thead tr {
+    display: none; /* hide table header */
+  }
+
+  .payments-table tr {
+    margin-bottom: 15px;
+    background-color: #fff;
+    padding: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    border-radius: 8px;
+  }
+
+  .payments-table td {
+    position: relative;
+    padding-left: 50%;
+    text-align: left;
+    border: none;
+  }
+
+  .payments-table td::before {
+    position: absolute;
+    top: 12px;
+    left: 15px;
+    width: 45%;
+    padding-right: 10px;
+    white-space: nowrap;
+    font-weight: 600;
+    content: attr(data-label); /* label from attribute */
+  }
+
+  .btn-download {
+    width: 100%;
+    margin-top: 8px;
+  }
+}

@@ -1,0 +1,248 @@
+/* ===============================
+   ADMIN COURSE PAGE
+================================ */
+.admin-courses {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem;
+  font-family: "Inter", sans-serif;
+  color: #111827;
+  min-height:  100vh;
+}
+
+/* ---------- DEADLINE ---------- */
+/* ===============================
+   DEADLINE SECTION
+================================ */
+.deadline-section {
+  background: #f3f4f6; /* light gray card */
+  padding: 1rem 1.5rem;
+  border-radius: 10px;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.deadline-section h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 0.8rem;
+  color: #111827;
+}
+
+.deadline-input-group {
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.deadline-input-group input[type="datetime-local"] {
+  flex: 1;
+  padding: 0.5rem 0.8rem;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 0.95rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.deadline-input-group input[type="datetime-local"]:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
+
+.deadline-input-group button {
+  padding: 0.55rem 1rem;
+  border-radius: 8px;
+  border: none;
+  background-color: #2563eb;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.deadline-input-group button:hover {
+  background-color: #1d4ed8;
+}
+
+.deadline-input-group button:active {
+  transform: scale(0.96);
+}
+
+.deadline-section p {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #6b7280;
+}
+
+/* ---------- CREATE COURSE FORM ---------- */
+.create-course-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.create-course-form input,
+.create-course-form select {
+  padding: 0.5rem;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  flex: 1 1 150px;
+}
+
+.create-course-form button {
+  padding: 0.5rem 1rem;
+  background: #16a34a;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.create-course-form button:hover {
+  background: #15803d;
+}
+
+/* ===============================
+   COURSE TABLE
+================================ */
+.course-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+.course-table th,
+.course-table td {
+  padding: 0.75rem 0.9rem;
+  font-size: 0.9rem;
+  text-align: left;
+}
+
+.course-table thead {
+  background: #111827;
+  color: #fff;
+}
+
+.course-table tbody tr {
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.course-table tbody tr:hover {
+  background: #f9fafb;
+}
+
+.course-table input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+/* ===============================
+   STATUS BADGES
+================================ */
+.status-badge {
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-align: center;
+  min-width: 30px;
+}
+
+.status-badge.C {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.status-badge.R {
+  background: #e0f2fe;
+  color: #075985;
+}
+
+.status-badge.E {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+/* ===============================
+   ACTION BUTTONS
+================================ */
+.action-buttons {
+  display: flex;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+}
+
+.action-buttons button {
+  padding: 0.35rem 0.6rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.activate-btn {
+  background: #16a34a;
+  color: #fff;
+}
+
+.activate-btn:hover {
+  background: #15803d;
+}
+
+.deactivate-btn {
+  background: #dc2626;
+  color: #fff;
+}
+
+.deactivate-btn:hover {
+  background: #b91c1c;
+}
+
+.assign-btn {
+  background: #2563eb;
+  color: #fff;
+}
+
+.assign-btn:hover {
+  background: #1d4ed8;
+}
+
+.action-buttons button:active {
+  transform: scale(0.96);
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+@media (max-width: 900px) {
+  .course-table {
+    font-size: 0.85rem;
+  }
+
+  .action-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .action-buttons button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 700px) {
+  .course-table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}

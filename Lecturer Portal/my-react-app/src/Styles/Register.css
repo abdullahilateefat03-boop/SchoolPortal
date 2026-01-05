@@ -1,0 +1,150 @@
+/* ===== GLOBAL BODY BACKGROUND ===== */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+
+  /* Background image */
+  background-image: url("/background.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  /* Optional overlay effect using gradient */
+  min-height: 100vh;
+}
+
+
+.register-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.register-form {
+  background-color: #fff;
+  padding: 40px 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 700px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.register-logo {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+  margin-bottom: 20px;
+}
+
+.register-title {
+  font-size: 26px;
+  font-weight: 600;
+  color: #203d64;
+  margin-bottom: 10px;
+}
+
+.register-subtitle {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.register-error {
+  color: #ef4444;
+  font-size: 14px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+/* Two-column rows */
+.register-row {
+  display: flex;
+  gap: 15px;
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+.register-row input,
+.register-row select {
+  flex: 1;
+  padding: 12px 15px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.2s ease-in-out;
+}
+
+.register-row input:focus,
+.register-row select:focus {
+  border-color: #203d64;
+  box-shadow: 0 0 0 2px rgba(32, 61, 100, 0.2);
+}
+
+/* Full width inputs */
+.register-form input[type="number"] {
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+/* File inputs */
+.file-label {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+  margin-bottom: 15px;
+  color: #374151;
+}
+
+.file-label input[type="file"] {
+  margin-top: 8px;
+}
+
+/* Button */
+.register-form button {
+  width: 100%;
+  padding: 12px;
+  background-color: #203d64;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.register-form button:hover {
+  background-color: #1c3555;
+}
+
+.register-form button:disabled {
+  background-color: #9ca3af;
+  cursor: not-allowed;
+}
+
+.register-form a {
+  color: #203d64;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.register-form a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .register-row {
+    flex-direction: column;
+  }
+}

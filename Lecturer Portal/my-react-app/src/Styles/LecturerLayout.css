@@ -1,0 +1,26 @@
+/* ================= ADMIN LAYOUT ================= */
+.admin-layout {
+  display: flex;
+  min-height: 100vh;
+  background-color:#f5f6f8; 
+}
+
+/* ================= MAIN CONTENT ================= */
+.admin-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  transition: margin-left 0.3s ease; /* optional for sidebar shift if used */
+}
+
+
+/* ================= RESPONSIVE ================= */
+@media screen and (max-width: 768px) {
+  .admin-layout {
+    flex-direction: column;
+  }
+
+  .admin-content {
+    margin-left: 0; /* ensures no shift on small screens */
+  }
+}

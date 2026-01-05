@@ -1,0 +1,124 @@
+/* =========================
+   Assign Lecturer Container
+========================= */
+.assign-lecturer-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  height: 100vh;
+}
+
+/* =========================
+   Headings
+========================= */
+.assign-lecturer-container h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #203d64; /* Deep navy */
+}
+
+.assign-lecturer-container h3 {
+  font-size: 22px;
+  margin-top: 30px;
+  margin-bottom: 10px;
+  color: #203d64;
+}
+
+/* =========================
+   Assignment Form
+========================= */
+.assign-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 30px;
+  background: #f4f7fb;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+.assign-form select,
+.assign-form button {
+  padding: 10px 12px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.assign-form select:disabled {
+  background: #e0e0e0;
+}
+
+.assign-form button {
+  background-color: #203d64;
+  color: #fff;
+  cursor: pointer;
+  border: none;
+  transition: background 0.3s ease;
+}
+
+.assign-form button:hover:not(:disabled) {
+  background-color: #0f2a4a;
+}
+
+/* =========================
+   Assigned Lecturers Table
+========================= */
+.assigned-lecturers-record {
+  margin-top: 20px;
+}
+
+.assigned-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.assigned-table th,
+.assigned-table td {
+  padding: 12px 15px;
+  text-align: center; /* Center content horizontally */
+  vertical-align: middle; /* Center content vertically */
+}
+
+.assigned-table thead {
+  background: #203d64;
+  color: #fff;
+  font-weight: bold;
+}
+
+.assigned-table tbody tr:nth-child(even) {
+  background: #f4f7fb;
+}
+
+.assigned-table tbody tr:hover {
+  background: #e0ebf5;
+}
+
+/* =========================
+   Empty Table / Message
+========================= */
+.assigned-lecturers-record p {
+  padding: 10px;
+  color: #555;
+  font-style: italic;
+}
+
+/* =========================
+   Responsive
+========================= */
+@media (max-width: 768px) {
+  .assign-form {
+    flex-direction: column;
+  }
+
+  .assigned-table th,
+  .assigned-table td {
+    padding: 10px;
+  }
+}

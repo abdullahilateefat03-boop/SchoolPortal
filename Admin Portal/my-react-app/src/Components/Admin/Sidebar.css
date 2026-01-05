@@ -1,0 +1,45 @@
+.sidebar {
+  position: absolute;
+  top: 55px;
+  left: -350px;
+  width: 250px;
+  height: 100vh;
+  background-color:#1f273a;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: left 0.3s ease;
+  z-index: 1000;
+  height: fit-content;
+}
+
+.sidebar.open {
+  left: 0;
+}
+
+.sidebar h3 {
+  margin: 10px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+  color: whitesmoke ;  
+  text-align: center;
+}
+
+.sidebar a {
+  color: #FFFFFF;
+  text-decoration: none;
+  padding: 10px 12px;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+.sidebar a:hover {
+  background-color: #2B4F85;
+}
+
+.sidebar a.active {
+  background-color: #92D7FF;
+  color: #203D64;
+  font-weight: 600;
+}

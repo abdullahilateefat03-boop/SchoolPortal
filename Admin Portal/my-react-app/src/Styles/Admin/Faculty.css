@@ -1,0 +1,98 @@
+/* Faculty.css */
+.faculty-page.full-page {
+  min-height: 100vh;
+  padding: 2rem 3rem;
+  background-color: #f5f5f5;
+  display: flex;
+  flex-direction: column;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.faculty-title {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #333;
+  font-size: 1.8rem;
+}
+
+/* Form styling */
+.faculty-form {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.faculty-input {
+  flex: 1;
+  padding: 0.6rem 0.8rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.faculty-submit {
+  padding: 0.6rem 1.2rem;
+  background-color: #4caf50;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.faculty-submit:hover {
+  background-color: #45a049;
+}
+
+/* Faculty list */
+.faculty-list {
+  list-style: none;
+  padding: 0;
+  flex-grow: 1;
+  overflow-y: auto;
+}
+
+.faculty-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fff;
+  margin-bottom: 0.8rem;
+  padding: 0.8rem 1rem;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.faculty-name {
+  font-weight: 500;
+  color: #333;
+}
+
+.faculty-actions button {
+  margin-left: 0.5rem;
+  padding: 0.3rem 0.7rem;
+  font-size: 0.85rem;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.faculty-edit {
+  background-color: #2196f3;
+  color: white;
+}
+
+.faculty-edit:hover {
+  background-color: #1976d2;
+}
+
+.faculty-delete {
+  background-color: #f44336;
+  color: white;
+}
+
+.faculty-delete:hover {
+  background-color: #d32f2f;
+}

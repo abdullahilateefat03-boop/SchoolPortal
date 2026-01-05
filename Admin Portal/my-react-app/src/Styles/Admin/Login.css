@@ -1,0 +1,113 @@
+/* ===== GLOBAL BODY BACKGROUND ===== */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+
+  /* Background image */
+  background-image: url("../../assets/background.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  /* Optional overlay effect using gradient */
+  min-height: 100vh;
+}
+
+/* ===== CENTER LOGIN FORM ===== */
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  /* Dark overlay for better contrast */
+  background: rgba(0, 0, 0, 0.55);
+}
+
+/* ===== LOGIN FORM CARD ===== */
+.login-form {
+  background: #ffffff;
+  width: 100%;
+  max-width: 420px;
+  padding: 35px 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+  text-align: center;
+}
+
+/* ===== LOGO ===== */
+.login-logo {
+  width: 90px;
+  margin-bottom: 10px;
+}
+
+/* ===== TEXT ===== */
+.login-form h2 {
+  margin: 10px 0 5px;
+  color: #222;
+}
+
+.login-subtitle {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+/* ===== ERROR ===== */
+.login-error {
+  color: #d32f2f;
+  background: #fdecea;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+/* ===== INPUTS & SELECT ===== */
+.login-form input,
+.login-form select {
+  width: 90%;
+  padding: 12px 14px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.login-form input:focus,
+.login-form select:focus {
+  outline: none;
+  border-color: #1976d2;
+}
+
+/* ===== BUTTON ===== */
+.login-form button {
+  width: 100%;
+  padding: 12px;
+  background: #1976d2;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.login-form button:hover {
+  background: #125aa3;
+}
+
+.login-form button:disabled {
+  background: #9bbce0;
+  cursor: not-allowed;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 480px) {
+  .login-form {
+    padding: 25px 20px;
+  }
+}

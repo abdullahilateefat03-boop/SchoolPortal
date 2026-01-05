@@ -1,0 +1,169 @@
+/* ===============================
+   PAGE
+================================ */
+.admin-page {
+  padding: 30px;
+  background: #f5f7fb;
+  min-height: 100vh;
+  width: fit-content;
+}
+
+.page-title {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 25px;
+  color: #1f2a44;
+}
+
+.loading {
+  text-align: center;
+  font-size: 18px;
+}
+
+/* ===============================
+   GRID
+================================ */
+.lecturer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(420px, 1fr));
+  gap: 22px;
+}
+
+/* ===============================
+   CARD
+================================ */
+.card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 22px;
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+/* ===============================
+   LAYOUT
+================================ */
+.lecturer-layout {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 25px;
+}
+
+/* ===============================
+   LEFT INFO
+================================ */
+.lecturer-info {
+  flex: 1;
+}
+
+.lecturer-info h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #1f2a44;
+}
+
+.lecturer-info p {
+  margin: 6px 0;
+  font-size: 14px;
+  color: #333;
+}
+
+.lecturer-info a {
+  color: #1f2a44;
+  text-decoration: underline;
+}
+
+.staff-id {
+  margin-top: 6px;
+  font-weight: 600;
+  color: #0b5ed7;
+}
+
+/* ===============================
+   STATUS BADGE
+================================ */
+.status-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  font-size: 12px;
+  border-radius: 20px;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.status-badge.accepted {
+  background: #e7f8ee;
+  color: #0f9d58;
+}
+
+.status-badge.rejected {
+  background: #fde8e8;
+  color: #dc2626;
+}
+
+.status-badge.review {
+  background: #fff4e5;
+  color: #f59e0b;
+}
+
+/* ===============================
+   ACTIONS
+================================ */
+.actions {
+  margin-top: 12px;
+  display: flex;
+  gap: 10px;
+}
+
+.actions button {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  font-size: 13px;
+  cursor: pointer;
+  background: #1f2a44;
+  color: white;
+}
+
+.actions button.reject {
+  background: #dc2626;
+}
+
+/* ===============================
+   RIGHT PASSPORT
+================================ */
+.lecturer-passport {
+  width: 140px;
+  display: flex;
+  justify-content: center;
+}
+
+.lecturer-passport img {
+  width: 130px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 14px;
+  border: 3px solid #1f2a44;
+  background: #eee;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+@media (max-width: 768px) {
+  .lecturer-layout {
+    flex-direction: column-reverse;
+    align-items: flex-start;
+  }
+
+  .lecturer-passport img {
+    width: 120px;
+    height: 140px;
+  }
+}

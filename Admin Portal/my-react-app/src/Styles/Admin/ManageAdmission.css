@@ -1,0 +1,78 @@
+
+
+/* ManageStudents.css */
+.admin-page {
+  padding: 30px;
+  background-color: #f5f7fa;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.admin-page h2 {
+  margin-bottom: 25px;
+  color: #333;
+  font-size: 28px;
+}
+
+.card {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+  margin: 0 0 10px 0;
+  color: #1a1a1a;
+}
+
+.card p {
+  margin: 5px 0;
+  font-size: 15px;
+  color: #555;
+}
+
+.actions {
+  margin-top: 15px;
+}
+
+.actions button {
+  padding: 7px 14px;
+  margin-right: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s ease;
+}
+
+.actions button:first-child {
+  background-color: #28a745;
+  color: white;
+}
+
+.actions button:first-child:hover {
+  background-color: #218838;
+}
+
+.actions .reject {
+  background-color: #dc3545;
+  color: white;
+}
+
+.actions .reject:hover {
+  background-color: #c82333;
+}
+
+p.error {
+  color: #dc3545;
+  font-weight: bold;
+}
